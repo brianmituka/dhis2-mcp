@@ -1,15 +1,24 @@
 {
   "name": "dhis2-mcp",
-  "version": "1.0.0",
+  "version": "0.2.0",
   "main": "dist/index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
     "build": "tsc",
     "start": "node dist/index.js"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "dhis2",
+    "health-data",
+    "llm"
+  ],
+  "author": "brianmituka",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brianmituka/dhis2-mcp.git"
+  },
   "description": "Read-only MCP server for DHIS2 health data",
   "type": "module",
   "dependencies": {
